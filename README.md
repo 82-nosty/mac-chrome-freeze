@@ -2,11 +2,11 @@
 
 **English** | [한국어](README.ko.md)
 
-Freeze Google Chrome at v150 on macOS 12 (Monterey) and macOS 13 (Ventura), blocking automatic updates, update prompts, and unsupported-OS banners.
+Freeze Google Chrome at v150 on **OpenCore Legacy Patcher (OCLP)** Macs running macOS 12 (Monterey) or macOS 13 (Ventura), blocking automatic updates, update prompts, and unsupported-OS banners.
 
-Designed for two cases:
+Designed for legacy Macs using OCLP:
 - **macOS 12**: Suppress the end-of-support banner on Chrome 150.
-- **macOS 13**: Stay on Chrome 150 to avoid GPU/rendering glitches introduced in newer builds.
+- **macOS 13**: Stay on Chrome 150 to avoid GPU and rendering glitches on OCLP-patched graphics in newer Chrome builds.
 
 > **Security notice**: Disabling browser updates stops security patches. Use only on legacy macOS setups where compatibility is required.
 
